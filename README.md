@@ -1,19 +1,19 @@
-# ✺ Minimal Quotes ✺
+# Minimal Quotes
 
 Um gerador de citações minimalista feito com **HTML, CSS e JavaScript** puro. Exibe frases aleatórias sobre simplicidade para inspirar e motivar.
 
-## ✹ Objetivo ✹
+## Objetivo
 
 Oferecer uma fonte de inspiração através de citações aleatórias, numa interface simples e fácil de usar onde o usuário gera frases com um único clique.
 
-## ✹ Recursos ✹
+## Recursos
 
 - **Citações aleatórias:** seleciona frases de uma coleção curada de pensamentos sobre simplicidade.
 - **Geração com um clique:** basta clicar no botão "New Quote".
 - **Tema claro/escuro automático:** segue a preferência do sistema (`prefers-color-scheme`).
 - **Design responsivo:** adapta-se a diferentes tamanhos de tela.
 
-## ✹ Estrutura ✹
+## Estrutura
 
 ```
 Minimal-Quotes/
@@ -24,7 +24,7 @@ Minimal-Quotes/
 └── README.md        # Documentação
 ```
 
-## ✹ Como rodar ✹
+## Como rodar
 
 Abra o `index.html` diretamente no navegador, ou sirva localmente:
 
